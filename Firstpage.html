@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una ang Ginoo - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .header {
+            background: linear-gradient(rgba(0, 5, 32, 0.6), rgba(0, 13, 71, 0.7)), 
+                        url('images/Hompage.png') center center / cover no-repeat !important;
+            position: relative;
+        }
+    </style>
+    <script>
+        // Prevent back navigation to landing/login pages after login
+        window.addEventListener('load', function() {
+            if (sessionStorage.getItem('isLoggedIn') === 'true') {
+                history.pushState(null, '', location.href);
+                window.addEventListener('popstate', function() {
+                    history.pushState(null, '', location.href);
+                });
+            }
+        });
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="Firstpage.html" class="active">Home</a></li>
+            <li><a href="pages/personal-reflection.html">Personal Reflection</a></li>
+            <li><a href="pages/community-service.html">Community Service</a></li>
+            <li><a href="pages/portfolio.html">Portfolio</a></li>
+            <li><a href="pages/educational.html">Educational</a></li>
+            <li><a href="pages/faith-technology.html">Faith & Technology</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <div class="header">
+        <div>
+            <h1>Una ang Ginoo</h1>
+            <p>God First - Technology & Faith Integration</p>
+            <p style="margin-top: 1rem; font-size: 0.95rem;">Demonstrating ethical responsibility, creativity, and technical proficiency through web design</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Introduction Section -->
+            <section>
+                <h2>Welcome</h2>
+                <p>Welcome to our "Una ang Ginoo" (God First) laboratory project. This website showcases how technology and faith can collaborate to inspire, inform, and uplift others through responsible and meaningful web content.</p>
+                <p>Our mission is to demonstrate ethical responsibility, creativity, and technical proficiency in web design while promoting positive, value-centered digital expression.</p>
+            </section>
+
+            <!-- Project Overview -->
+            <section>
+                <h2>Project Overview</h2>
+                <p>This multi-section webpage reflects the faith-based values of "Una ang Ginoo" (God First) and "Light of the World." Each page is designed to demonstrate different aspects of ethical web design and responsible digital citizenship.</p>
+                
+                <div class="grid">
+                    <div class="card">
+                        <h4>Personal Reflection</h4>
+                        <p>Explore reflections on faith, integrity, and responsible digital citizenship. Share inspirational content about living with purpose.</p>
+                        <a href="pages/personal-reflection.html" class="btn">Learn More</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>Community Service</h4>
+                        <p>Discover how community initiatives and advocacy can create positive change. Promote service-oriented values in your digital presence.</p>
+                        <a href="pages/community-service.html" class="btn">Learn More</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>Portfolio</h4>
+                        <p>A personal portfolio highlighting your work, goals, and guiding values. Design elements align with the "Light of the World" theme.</p>
+                        <a href="pages/portfolio.html" class="btn">Learn More</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>Educational</h4>
+                        <p>Learn about moral and ethical digital practices. Explore topics like online kindness and honesty in digital creation.</p>
+                        <a href="pages/educational.html" class="btn">Learn More</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>Faith & Technology</h4>
+                        <p>A creative page showing how technology can spread positivity and spiritual messages online.</p>
+                        <a href="pages/faith-technology.html" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Core Values Section -->
+            <section>
+                <h2>Our Core Values</h2>
+                <div class="grid">
+                    <div>
+                        <h3>Ethical Responsibility</h3>
+                        <p>We believe in using technology responsibly and ethically. Our digital content reflects honesty, integrity, and respect for others.</p>
+                    </div>
+                    <div>
+                        <h3>Creativity</h3>
+                        <p>We express ourselves creatively while maintaining our faith-based values. Technology is a tool for meaningful expression.</p>
+                    </div>
+                    <div>
+                        <h3>Technical Proficiency</h3>
+                        <p>We demonstrate competence in web design, utilizing well-structured HTML, organized CSS, and responsive design principles.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Responsive Design Section -->
+            <section>
+                <h2>Features</h2>
+                <ul>
+                    <li><strong>Responsive Design:</strong> This website adapts beautifully to all screen sizes - desktop, tablet, and mobile</li>
+                    <li><strong>Interactive Navigation:</strong> Smooth navigation between pages with hover effects and visual feedback</li>
+                    <li><strong>Color Palette:</strong> Navy blue and khaki colors create a professional and accessible design</li>
+                    <li><strong>Accessibility:</strong> Semantic HTML and proper contrast ratios ensure accessibility for all users</li>
+                    <li><strong>Smooth Animations:</strong> Subtle transitions and hover effects enhance user experience</li>
+                    <li><strong>Clean Code:</strong> Well-structured HTML and organized CSS for easy maintenance</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Una ang Ginoo - God First | Laboratory Project</p>
+        <p>Demonstrating ethical responsibility, creativity, and technical proficiency in web design</p>
+        <p>Reflecting on faith, community service, and positive digital expression</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
